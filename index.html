@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ultra Vault</title>
+    <meta name="description" content="Ultra Vault is a desktop app for boards, pages, notes, tasks and a calendar, kept in your own Google Drive." />
+    <link rel="icon" href="icon.png" />
+    <style>
+      :root {
+        --bg: #f6f5f2;
+        --card: #ffffff;
+        --text: #26262a;
+        --muted: #6c6c72;
+        --accent: #4a90e2;
+        --border: #e4e3df;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #17181b;
+          --card: #212328;
+          --text: #ececee;
+          --muted: #a2a3a9;
+          --accent: #6aa8f0;
+          --border: #33353b;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+      main {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        margin-bottom: 18px;
+      }
+      header img {
+        width: 72px;
+        height: 72px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 40px;
+        line-height: 1.1;
+      }
+      .tagline {
+        margin: 4px 0 0;
+        color: var(--muted);
+        font-size: 18px;
+      }
+      .cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 28px 0 40px;
+      }
+      .button {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 10px;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .button.secondary {
+        background: transparent;
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 14px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px 20px;
+      }
+      .card h3 {
+        margin: 0 0 6px;
+        font-size: 17px;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      h2 {
+        margin: 44px 0 12px;
+        font-size: 24px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li + li {
+        margin-top: 6px;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 48px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icon.png" alt="Ultra Vault logo" />
+        <div>
+          <h1>Ultra Vault</h1>
+          <p class="tagline">Boards, pages, notes, tasks and a calendar, in one app, kept in your own Google Drive.</p>
+        </div>
+      </header>
+
+      <p>
+        Ultra Vault is a desktop app for Windows. Collect ideas on visual boards, write pages and daily notes, plan with tasks and a calendar, and keep
+        everything in sync between your computers through your own Google Drive. There is no Ultra Vault account and no Ultra Vault server: your work
+        stays on your computer and in your Google account.
+      </p>
+
+      <div class="cta">
+        <a class="button" href="https://github.com/WessamMahjoob/UltraVault/releases/latest">Download for Windows</a>
+        <a class="button secondary" href="privacy.html">Privacy policy</a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Boards</h3>
+          <p>Notes, to-do lists, pictures, links, drawings and arrows on an endless canvas, with boards inside boards.</p>
+        </div>
+        <div class="card">
+          <h3>Pages</h3>
+          <p>Notes with headings, lists, tables and links between pages, saved as plain Markdown files you can open anywhere.</p>
+        </div>
+        <div class="card">
+          <h3>Tasks &amp; calendar</h3>
+          <p>To-dos with due dates and reminders, a month, week and day calendar, and your Google Calendar events alongside.</p>
+        </div>
+        <div class="card">
+          <h3>Synced through your Google Drive</h3>
+          <p>Projects live in an “Ultra Vault Projects” folder in your Drive and on your computer, and work offline too.</p>
+        </div>
+      </div>
+
+      <h2>How Ultra Vault uses your Google account</h2>
+      <ul>
+        <li>
+          <b>Google Drive</b> (when you sign in): Ultra Vault saves and syncs your projects in your Drive. It uses Google’s <code>drive.file</code> permission,
+          so it can only see the files and folders it created itself, nothing else in your Drive.
+        </li>
+        <li>
+          <b>Google Calendar</b> (only if you choose “Connect Google Calendar”): Ultra Vault shows your calendar events next to your tasks, adds or deletes an
+          event when you ask it to, and, if you turn it on, puts your tasks that have dates into your calendar so Google reminds you.
+        </li>
+        <li>Your Google data goes directly between your computer and Google. It is never sent to or stored on any server of ours, and never sold or shared.</li>
+      </ul>
+      <p>Read the full <a href="privacy.html">privacy policy</a>.</p>
+
+      <footer>
+        Ultra Vault · made by Wessam Mahjoob · <a href="privacy.html">Privacy policy</a> ·
+        <a href="https://github.com/WessamMahjoob/UltraVault/releases">Downloads</a>
+      </footer>
+    </main>
+  </body>
+</html>
